@@ -1,0 +1,14 @@
+{% extends 'main.html' %}
+{% block content %}
+
+<div class="delete-container">
+    <h2 class="delete-title">⚠️ Are you sure you want to delete <strong>{{ patient.name }}</strong>?</h2>
+
+    <form action="" method="POST" class="delete-form">
+        {% csrf_token %}
+        <button type="submit" class="delete-btn">✅ Yes, Delete</button>
+        <a href="{% url 'read_patient' %}" class="cancel-link">❌ Cancel</a>
+    </form>
+</div>
+
+{% endblock %}

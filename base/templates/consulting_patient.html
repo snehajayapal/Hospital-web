@@ -1,0 +1,29 @@
+{% extends 'main.html' %}
+{% block content %}
+<h2>Patients under "{{ consulting }}" ({{ count }})</h2>
+
+<table border="1" width="100%">
+  <tr>
+    <th>Name</th>
+    <th>Age</th>
+    <th>Gender</th>
+    <th>Address</th>
+    <th>Contact</th>
+    <th>Date</th>
+  </tr>
+  {% for p in patients %}
+  <tr>
+    <td>{{ p.name }}</td>
+    <td>{{ p.age }}</td>
+    <td>{{ p.gender }}</td>
+    <td>{{ p.address }}</td>
+    <td>{{ p.contact }}</td>
+    <td>{{ p.date }}</td>
+  </tr>
+  {% empty %}
+  <tr><td colspan="6">No patients found for this consulting.</td></tr>
+  {% endfor %}
+</table>
+
+<a href="{% url 'read_patient' %}">🔙 Back to Patient List</a>
+{% endblock %}

@@ -1,0 +1,495 @@
+/* ================== Global Styles ================== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.btn {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    border: none;
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+.btn:focus {
+    outline: 2px solid #0056b3;
+    outline-offset: 2px;
+}
+
+/* ================== Profile ================== */
+.profile-container {
+    max-width: 600px;
+    margin: 50px auto;
+    background: #f9f9f9;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.profile-title {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.welcome-text {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.profile-details {
+    text-align: left;
+    padding: 10px 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+    margin-bottom: 20px;
+}
+
+.profile-details p {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+.profile-buttons {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 15px;
+}
+
+/* ================== Login ================== */
+.login-container {
+    max-width: 400px;
+    margin: 60px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.login-title {
+    font-size: 26px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.message {
+    font-size: 14px;
+    padding: 8px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.message.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.message.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.login-form label {
+    font-size: 15px;
+    font-weight: bold;
+    color: #444;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.login-button {
+    width: 100%;
+    background: #007bff;
+}
+
+.login-button:hover {
+    background: #0056b3;
+}
+
+.signup-link {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.signup-link a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+/* ================== Register ================== */
+.register-container {
+    max-width: 450px;
+    margin: 60px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.register-title {
+    font-size: 26px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.register-form label {
+    font-weight: bold;
+    color: #444;
+}
+
+.register-form input {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.register-button {
+    width: 100%;
+    background: #28a745;
+}
+
+.register-button:hover {
+    background: #218838;
+}
+
+/* ================== Update Password ================== */
+.update-password-container {
+    max-width: 400px;
+    margin: 60px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.update-password-title {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.update-password-form label {
+    font-weight: bold;
+    color: #444;
+}
+
+.update-password-form input {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.update-password-button {
+    width: 100%;
+    background: #ff9800;
+}
+
+.update-password-button:hover {
+    background: #e68900;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #007bff;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* ================== Update Profile ================== */
+.update-profile-container {
+    max-width: 500px;
+    margin: 60px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.update-title {
+    font-size: 26px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.update-form label {
+    font-weight: bold;
+    color: #444;
+}
+
+.update-form input {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* ================== Add Patient ================== */
+.add-patient-container {
+    max-width: 500px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.add-title {
+    text-align: center;
+    font-size: 26px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.add-form label {
+    font-weight: bold;
+    color: #444;
+}
+
+.add-form input,
+.add-form select {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.save-btn {
+    width: 100%;
+    background: #28a745;
+}
+
+.save-btn:hover {
+    background: #218838;
+}
+
+
+
+/* ================== Patient List ================== */
+.patient-list-container {
+    max-width: 95%;
+    margin: 30px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.patient-title {
+    text-align: center;
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.patient-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.patient-table th, .patient-table td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.patient-table th {
+    background: #007bff;
+    color: white;
+    font-weight: bold;
+}
+
+.patient-table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.patient-table tr:hover {
+    background: #f1f1f1;
+}
+
+.btn-update {
+    background: #28a745;
+}
+
+.btn-update:hover {
+    background: #218838;
+}
+
+.btn-delete {
+    background: #dc3545;
+}
+
+.btn-delete:hover {
+    background: #c82333;
+}
+
+/* ================== Search ================== */
+.search-title {
+    text-align: center;
+    font-size: 22px;
+    margin-top: 20px;
+    color: #333;
+}
+
+.search-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 20px auto;
+    max-width: 400px;
+}
+
+.search-input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: border 0.3s ease;
+}
+
+.search-input:focus {
+    border: 1px solid #007bff;
+    outline: none;
+}
+
+.search-btn {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.search-btn:hover {
+    background: #0056b3;
+}
+
+/* ================== Home ================== */
+.home-container {
+    min-height: 100vh;
+    background: url('../images/hospital_bg.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.home-title {
+    background: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    padding: 20px 40px;
+    border-radius: 10px;
+    font-size: 28px;
+
+}
+.add-patient-container {
+    max-width: 500px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.add-title {
+    text-align: center;
+    font-size: 26px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.add-form label {
+    font-weight: bold;
+    color: #444;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.add-form input,
+.add-form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.save-btn {
+    width: 100%;
+    background: #28a745;
+}
+
+.save-btn:hover {
+    background: #218838;
+}
+
+.btn-back {
+    display: inline-block;
+    margin-top: 15px;
+    background: #6c757d;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background 0.3s ease;
+    text-decoration: none;
+}
+
+.btn-back:hover {
+    background: #5a6268;
+}
